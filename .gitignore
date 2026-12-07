@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+data/
+eval_out/
+scenes.json
+*_results_nusc.json
+tracking_results.json
